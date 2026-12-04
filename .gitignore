@@ -1,0 +1,9 @@
+# Generated data: decompiler/model output and benchmark sets (rebuild with the scripts).
+*.jsonl
+*.log
+*.err
+issue-url.txt
+out/
+ghidra/
+bin/
+__pycache__/
